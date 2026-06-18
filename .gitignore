@@ -1,0 +1,12 @@
+# Claude Code internal state (not for sharing)
+.claude/
+
+# secrets (names only, but never commit)
+.secrets.json
+*.env
+.env*
+
+# misc
+.DS_Store
+node_modules/
+dist/
